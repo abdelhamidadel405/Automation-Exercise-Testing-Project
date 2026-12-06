@@ -1,23 +1,31 @@
-# IDE / build
+# Java / Maven
+target/
+*.class
+*.log
+
+# IDE
 .idea/
 *.iml
-target/
-bin/
+.vscode/
 .settings/
 .project
 .classpath
 
-# Test outputs
+# Test outputs and local artifacts
 allure-results/
 allure-report/
-/screenshots/
-/test-output/
+test-output/
+reports/
+screenshots/
+downloads/
 
-# Secrets and local config
+# Secrets and local configuration
 .env
 *.local
-config-private.*
+secrets.*
+config-private.properties
 
 # OS
 .DS_Store
 Thumbs.db
+desktop.ini
