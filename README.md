@@ -54,3 +54,7 @@ Use only endpoints listed in the official [Automation Exercise API list](https:/
 ## Current status
 
 Repository structure and planning documents are prepared. Test cases, automation scripts, Postman collections, and execution evidence must be added as the team completes the work.
+
+---
+
+*Repository setup, organization, and version control managed by Abdelhamid Adel.*
