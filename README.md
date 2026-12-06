@@ -4,25 +4,26 @@ A team software testing project for the [Automation Exercise](https://automation
 
 ## Project structure
 
+The folders are numbered to keep the workflow in the intended order:
+
 ```text
 .
-├── README.md
-├── Project-Documentation/
-├── Manual-Testing/
-├── Automation-Testing/
-├── API-Testing/
-├── Test-Reports/
-└── Archive/
-    └── Old-Hotel-Booking-System/
+├── 01-Manual-Testing/
+│   └── Bug-Reports/
+├── 02-Automation-Testing/
+│   └── Execution-Reports/
+├── 03-API-Testing/
+│   └── Execution-Reports/
+├── 04-Project-Documentation/
+└── README.md
 ```
 
 ## Testing areas
 
-- **Manual-Testing/** — one shared location for the team's manual test cases, execution sheets, and bug reports.
-- **Automation-Testing/** — one Java, Selenium WebDriver, and TestNG automation project.
-- **API-Testing/** — one shared Postman workspace with collections and environments. Only officially documented API endpoints will be tested.
-- **Test-Reports/** — consolidated reports for manual, automation, and API execution.
-- **Project-Documentation/** — project planning and requirements documents.
+- **01-Manual-Testing/** — shared manual test cases and bug reports.
+- **02-Automation-Testing/** — one shared Java, Selenium WebDriver, and TestNG automation project.
+- **03-API-Testing/** — shared Postman collection and environment, using only officially documented endpoints.
+- **04-Project-Documentation/** — project planning and requirements documents.
 
 ## Team workflow
 
