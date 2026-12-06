@@ -1,8 +1,9 @@
 # Project Documentation
 
-The approved project planning and requirements DOCX files belong in this folder.
+This folder contains the approved planning and requirements documents for the Automation Exercise Testing Project.
 
-- `Automation_Exercise_Project_Planning.docx`
-- `Automation_Exercise_Requirements_Document.docx`
+## Required documents
+- `Automation_Exercise_Project_Planning.docx` — project scope, team plan, roles, schedule, risks, tools, and deliverables.
+- `Automation_Exercise_Requirements_Document.docx` — functional and non-functional requirements, feature allocation, acceptance criteria, and traceability.
 
-These two Word documents are prepared locally and should be uploaded here. Keep versioned copies when approved changes are made.
+**Upload note:** The two DOCX source files are prepared locally. Add them here using the exact filenames above. Do not upload the old Hotel Booking System document as a current project document.
