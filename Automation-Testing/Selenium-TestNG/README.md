@@ -1,5 +1,21 @@
-# Selenium + TestNG Automation
+# Selenium UI Automation
 
-Java 17+ and Maven project location. Add maintainable tests for the feature allocations. Keep browser setup centralized, use explicit waits, isolate test data, and avoid hard-coded credentials.
+Target stack:
+- Java JDK 17+
+- Apache Maven
+- Selenium WebDriver
+- TestNG
 
-Automation has not been implemented yet. Add source code and execution evidence as the team develops it.
+Suggested Maven layout:
+```text
+src/
+  test/
+    java/
+      tests/
+      pages/
+      utilities/
+    resources/
+pom.xml
+```
+
+Add the actual Maven project, page objects, test classes, configuration, and test data here. Do not commit passwords or machine-specific browser paths. Configure browser setup through WebDriverManager or Selenium Manager as appropriate.
