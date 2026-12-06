@@ -1,5 +1,5 @@
 # Member 4 — Marwan Mohamed Mohamed Naguib
 
-Assigned features: Brand Products, Add to Cart, Product Quantity, Remove from Cart.
+Assigned features: Brand Products; Add to Cart; Product Quantity; Remove from Cart.
 
-Use documented API operations only where applicable. Cart UI workflows may be API N/A if the official API docs do not define a matching endpoint.
+Deliver: manual test cases and Selenium/TestNG UI automation. API coverage applies only where the official documentation provides a matching endpoint, such as brands list. Cart operations and quantity changes have no dedicated documented API endpoints; mark API N/A.
