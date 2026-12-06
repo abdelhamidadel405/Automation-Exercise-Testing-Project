@@ -1,0 +1,23 @@
+# IDE / build
+.idea/
+*.iml
+target/
+bin/
+.settings/
+.project
+.classpath
+
+# Test outputs
+allure-results/
+allure-report/
+/screenshots/
+/test-output/
+
+# Secrets and local config
+.env
+*.local
+config-private.*
+
+# OS
+.DS_Store
+Thumbs.db
