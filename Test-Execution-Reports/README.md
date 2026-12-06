@@ -1,3 +1,9 @@
 # Test Execution Reports
 
-Store dated manual and automation execution summaries here. Include build/commit, browser and version, environment, executed test count, Passed/Failed/Blocked/Not Run totals, linked defects, and evidence. Never claim tests passed unless they were actually executed.
+Store dated execution summaries here:
+- Manual execution summary
+- Automation execution report (TestNG)
+- API execution summary (Postman)
+- Defect summary and retest results
+
+Only add reports after tests have actually been executed. Never mark unexecuted cases as Passed.
