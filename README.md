@@ -4,21 +4,17 @@ A team software testing graduation project for the [Automation Exercise](https:/
 
 ## Project Workspace
 
-Use the links below to open each project section and its deliverables.
-
-### 01. Planning
-- [Project Planning Document](04-Project-Documentation/Automation_Exercise_Project_Planning.docx)
-- [Requirements Document](04-Project-Documentation/Automation_Exercise_Requirements_Document-.docx)
+### 01. Project Documentation
+- [Project Planning Document](01-Project-Documentation/Automation_Exercise_Project_Planning.docx)
+- [Requirements Document](01-Project-Documentation/Automation_Exercise_Requirements_Document-.docx)
 
 ### 02. Manual Testing
-- [Test Cases](01-Manual-Testing/Test-Cases/README.md)
-- [Bug Reports](01-Manual-Testing/Bug-Report/README.md)
+- [Test Cases](02-Manual-Testing/Test-Cases/README.md)
+- [Bug Reports](02-Manual-Testing/Bug-Report/README.md)
 
-### 03. Automation
-- [UI Automation — Java, Selenium WebDriver & TestNG](02-Automation-Testing/README.md)
-- [Automation Execution Reports](02-Automation-Testing/Execution-Reports/README.md)
-- [API Testing — Postman](03-API-Testing/README.md)
-- [API Execution Reports](03-API-Testing/Execution-Reports/README.md)
+### 03. Automation Testing
+- [UI Automation — Java, Selenium WebDriver & TestNG](03-Automation-Testing/README.md)
+- [Automation Execution Reports](03-Automation-Testing/Execution-Reports/README.md)
 
 ### 04. Presentation
 - [PowerPoint Presentation Folder](04-Presentation/README.md)
@@ -37,14 +33,10 @@ Use the links below to open each project section and its deliverables.
 ## Tools & Technologies
 - Manual Testing: Excel
 - UI Automation: Java, Maven, Selenium WebDriver, TestNG
-- API Testing: Postman
 - Version Control: Git & GitHub
 
 ## Team Workflow
 All six members contribute to the shared project folders. Feature ownership is defined in the Requirements Document. Upload only actual test results and evidence; never add invented execution results or real credentials.
-
-## API Scope
-Use only endpoints listed in the official [Automation Exercise API list](https://www.automationexercise.com/api_list). If a feature has no suitable documented endpoint, record API coverage as **N/A**.
 
 ---
 *Project organization managed by Abdelhamid Adel.*
