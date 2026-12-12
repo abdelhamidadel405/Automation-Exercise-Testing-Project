@@ -4,20 +4,22 @@ A team software testing graduation project for the [Automation Exercise](https:/
 
 ## Project Workspace
 
+All links below use direct GitHub URLs so they open the correct file or folder from the README.
+
 ### 01. Project Documentation
-- [Project Planning Document](01-Project-Documentation/Automation_Exercise_Project_Planning.docx)
-- [Requirements Document](01-Project-Documentation/Automation_Exercise_Requirements_Document-.docx)
+- [Project Planning Document](https://github.com/abdelhamidadel405/Automation-Exercise-Testing-Project/blob/main/01-Project-Documentation/Automation_Exercise_Project_Planning.docx)
+- [Requirements Document](https://github.com/abdelhamidadel405/Automation-Exercise-Testing-Project/blob/main/01-Project-Documentation/Automation_Exercise_Requirements_Document-.docx)
 
 ### 02. Manual Testing
-- [Test Cases](02-Manual-Testing/Test-Cases/README.md)
-- [Bug Reports](02-Manual-Testing/Bug-Report/README.md)
+- [Test Cases](https://github.com/abdelhamidadel405/Automation-Exercise-Testing-Project/tree/main/02-Manual-Testing/Test-Cases)
+- [Bug Reports](https://github.com/abdelhamidadel405/Automation-Exercise-Testing-Project/tree/main/02-Manual-Testing/Bug-Report)
 
 ### 03. Automation Testing
-- [UI Automation — Java, Selenium WebDriver & TestNG](03-Automation-Testing/README.md)
-- [Automation Execution Reports](03-Automation-Testing/Execution-Reports/README.md)
+- [UI Automation — Java, Selenium WebDriver & TestNG](https://github.com/abdelhamidadel405/Automation-Exercise-Testing-Project/tree/main/03-Automation-Testing)
+- [Automation Execution Reports](https://github.com/abdelhamidadel405/Automation-Exercise-Testing-Project/tree/main/03-Automation-Testing/Execution-Reports)
 
 ### 04. Presentation
-- [PowerPoint Presentation Folder](04-Presentation/README.md)
+- [PowerPoint Presentation Folder](https://github.com/abdelhamidadel405/Automation-Exercise-Testing-Project/tree/main/04-Presentation)
 
 ## Team Feature Ownership
 
