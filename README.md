@@ -1,60 +1,50 @@
 # Automation Exercise Testing Project
 
-A team software testing project for the [Automation Exercise](https://automationexercise.com/) e-commerce practice website.
+A team software testing graduation project for the [Automation Exercise](https://automationexercise.com/) website.
 
-## Project structure
+## Project Workspace
 
-The folders are numbered to keep the workflow in the intended order:
+Use the links below to open each project section and its deliverables.
 
-```text
-.
-├── 01-Manual-Testing/
-│   └── Bug-Reports/
-├── 02-Automation-Testing/
-│   └── Execution-Reports/
-├── 03-API-Testing/
-│   └── Execution-Reports/
-├── 04-Project-Documentation/
-└── README.md
-```
+### 01. Planning
+- [Project Planning Document](04-Project-Documentation/Automation_Exercise_Project_Planning.docx)
+- [Requirements Document](04-Project-Documentation/Automation_Exercise_Requirements_Document-.docx)
 
-## Testing areas
+### 02. Manual Testing
+- [Test Cases](01-Manual-Testing/Test-Cases/README.md)
+- [Bug Reports](01-Manual-Testing/Bug-Report/README.md)
 
-- **01-Manual-Testing/** — shared manual test cases and bug reports.
-- **02-Automation-Testing/** — one shared Java, Selenium WebDriver, and TestNG automation project.
-- **03-API-Testing/** — shared Postman collection and environment, using only officially documented endpoints.
-- **04-Project-Documentation/** — project planning and requirements documents.
+### 03. Automation
+- [UI Automation — Java, Selenium WebDriver & TestNG](02-Automation-Testing/README.md)
+- [Automation Execution Reports](02-Automation-Testing/Execution-Reports/README.md)
+- [API Testing — Postman](03-API-Testing/README.md)
+- [API Execution Reports](03-API-Testing/Execution-Reports/README.md)
 
-## Team workflow
+### 04. Presentation
+- [PowerPoint Presentation Folder](04-Presentation/README.md)
 
-All six members contribute to the same testing folders. Feature ownership is defined in the Requirements Document; folders are not separated by member.
-
-## Team feature ownership
+## Team Feature Ownership
 
 | Member | Assigned features |
 |---|---|
-| Member 1 — Abdelhamid Adel | Registration, Existing Email, Valid Login, Invalid Login |
-| Member 2 — Hesham Ibrahim | Logout, Update Account, Delete Account, Contact Us |
-| Member 3 — Hesham Ahmed | View Products, Product Details, Search Products, Category Products |
-| Member 4 — Marwan | Brand Products, Add to Cart, Product Quantity, Remove from Cart |
-| Member 5 — Mohamed Sameh | Checkout Registration, Checkout Login, Address Verification, Order Review |
-| Member 6 — Ahmed Mostafa | Payment, Order Confirmation, Invoice Download, Subscription |
+| Abdelhamid Adel | Registration, Existing Email, Valid Login, Invalid Login |
+| Hesham Ibrahim | Logout, Update Account, Delete Account, Contact Us |
+| Hesham Ahmed | View Products, Product Details, Search Products, Category Products |
+| Marwan | Brand Products, Add to Cart, Product Quantity, Remove from Cart |
+| Mohamed Sameh | Checkout Registration, Checkout Login, Address Verification, Order Review |
+| Ahmed Mostafa | Payment, Order Confirmation, Invoice Download, Subscription |
 
-## Technology
+## Tools & Technologies
+- Manual Testing: Excel
+- UI Automation: Java, Maven, Selenium WebDriver, TestNG
+- API Testing: Postman
+- Version Control: Git & GitHub
 
-- Manual testing: Excel
-- UI automation: Java, Maven, Selenium WebDriver, TestNG
-- API testing: Postman
-- Version control: Git and GitHub
+## Team Workflow
+All six members contribute to the shared project folders. Feature ownership is defined in the Requirements Document. Upload only actual test results and evidence; never add invented execution results or real credentials.
 
-## API scope
-
-Use only endpoints listed in the official [Automation Exercise API list](https://www.automationexercise.com/api_list). If a feature has no suitable documented endpoint, record API testing as **N/A** rather than inventing an endpoint.
-
-## Current status
-
-Repository structure and planning documents are prepared. Test cases, automation scripts, Postman collections, and execution evidence must be added as the team completes the work.
+## API Scope
+Use only endpoints listed in the official [Automation Exercise API list](https://www.automationexercise.com/api_list). If a feature has no suitable documented endpoint, record API coverage as **N/A**.
 
 ---
-
-*Repository setup, organization, and version control managed by Abdelhamid Adel.*
+*Project organization managed by Abdelhamid Adel.*
